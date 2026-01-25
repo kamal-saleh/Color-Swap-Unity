@@ -7,7 +7,7 @@ public class CircleNode : MonoBehaviour
 
     [SerializeField] private Color color;
     [SerializeField] private RectTransform baseSlot;
-    [SerializeField] private float moveDuration = 0.5f;
+    [SerializeField] private float moveDuration;
 
     private RectTransform rect;
 
