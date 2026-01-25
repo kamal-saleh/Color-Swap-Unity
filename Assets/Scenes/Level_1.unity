@@ -1986,6 +1986,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Result Panel
       objectReference: {fileID: 0}
+    - target: {fileID: 5191355315181982753, guid: 752f92dbb7a26cf4da77a0c0e209c5c2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6982653583180482921, guid: 752f92dbb7a26cf4da77a0c0e209c5c2, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

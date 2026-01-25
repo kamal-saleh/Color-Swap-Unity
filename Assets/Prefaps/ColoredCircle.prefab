@@ -91,6 +91,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CircleNode
   color: {r: 0, g: 0, b: 0, a: 0}
   baseSlot: {fileID: 0}
+  moveDuration: 0.3
 --- !u!114 &2514054568760172699
 MonoBehaviour:
   m_ObjectHideFlags: 0

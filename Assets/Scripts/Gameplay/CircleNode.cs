@@ -7,6 +7,7 @@ public class CircleNode : MonoBehaviour
 
     [SerializeField] private Color color;
     [SerializeField] private RectTransform baseSlot;
+    [SerializeField] private float moveDuration = 0.5f;
 
     private RectTransform rect;
 
@@ -15,9 +16,9 @@ public class CircleNode : MonoBehaviour
         rect = GetComponent<RectTransform>();
     }
 
-    public void MoveToBase(float duration = 0.2f)
+    public void MoveToBase()
     {
-        rect.DOAnchorPos(baseSlot.anchoredPosition, duration);
+        rect.DOAnchorPos(baseSlot.anchoredPosition, moveDuration);
     }
 
     public void SetBase(RectTransform newBase)

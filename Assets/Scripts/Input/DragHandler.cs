@@ -21,7 +21,7 @@ public class DragHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         image = GetComponent<Image>();
 
         if (draggedNode == null)
-            Debug.LogError("CircleNode is missing on DragHandler object");
+            Debug.LogError("CircleNode Script is missing");
 
         if (swapController == null)
             Debug.LogError("SwapController reference is not set");
