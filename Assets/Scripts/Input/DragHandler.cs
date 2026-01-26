@@ -11,7 +11,6 @@ public class DragHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     private CircleNode draggedNode;
     private RectTransform rect;
     private Image image;
-
     private bool canDrag = true;
 
     private void Awake()
